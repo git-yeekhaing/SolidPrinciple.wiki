@@ -34,4 +34,7 @@ The Interface Segregation Principle states that “Clients should not be forced 
 Let us break down the above definition into two parts.  
 
 1. First, no class should be forced to implement any method(s) of an interface they don’t use.
-1. Secondly, instead of creating a large or you can say fat interfaces, create multiple smaller interfaces with the aim that the clients should only think about the methods that are of interest to them.
+1. Secondly, instead of creating a large or you can say fat interfaces, create multiple smaller interfaces with the aim that the clients should only think about the methods that are of interest to them.  
+
+**Dependency Inversion Principle in C# **  
+
